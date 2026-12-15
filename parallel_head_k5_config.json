@@ -1,0 +1,13 @@
+{
+  "hidden_size": 2560,
+  "num_heads": 5,
+  "bottleneck_dim": 1024,
+  "best_val_tau": 1.918,
+  "val_head_acc": [
+    53.94,
+    27.97,
+    16.7,
+    10.89,
+    7.95
+  ]
+}

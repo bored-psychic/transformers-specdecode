@@ -1,0 +1,21 @@
+{
+  "hidden_size": 2560,
+  "state_dim": 1024,
+  "max_steps": 7,
+  "vocab_k": 16384,
+  "tap_indices": [
+    2,
+    18
+  ],
+  "best_val_tau": 1.663,
+  "val_rollout_acc": [
+    39.38,
+    18.05,
+    10.88,
+    7.36,
+    5.78,
+    4.42,
+    3.77
+  ],
+  "val_vocab_cov_pct": 96.06
+}
