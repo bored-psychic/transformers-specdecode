@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specdecode"
+version = "0.1.0"
+description = "Speculative decoding with trained draft heads on Apple Silicon, using MLX"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mlx", "mlx-lm", "numpy", "datasets"]
+
+[tool.setuptools.packages.find]
+include = ["specdecode*"]

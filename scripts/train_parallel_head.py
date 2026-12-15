@@ -7,18 +7,11 @@ import mlx.nn as nn
 import mlx.optimizers as optim
 from mlx_lm import load
 
-from draft_head_model import (
-    TokenConditionedDraftHead,
-    project_lm_head,
-    generate_baseline_greedy,
-    generate_parallel_spec_greedy,
+from specdecode.heads.common import project_lm_head
+from specdecode.heads.token_conditioned import TokenConditionedDraftHead
+from specdecode.utils import (
+    DATA_PATH, PARALLEL_WEIGHTS, TARGET_MODEL, clear_mlx_cache, config_path, load_records, split_records,
 )
-
-
-def clear_mlx_cache():
-    fn = getattr(mx, "clear_cache", None) or getattr(mx.metal, "clear_cache", None)
-    if fn is not None:
-        fn()
 
 
 def extract_features(target, records: list[dict], k: int):
@@ -101,8 +94,8 @@ def evaluate(head, target, H_val, C_val, Y_val, act_dtype, batch_size=128):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data", default="/Users/kiyo/transformers/distill_qwen3_4b.jsonl")
-    parser.add_argument("--out", default="/Users/kiyo/transformers/parallel_head_k5.safetensors")
+    parser.add_argument("--data", default=str(DATA_PATH))
+    parser.add_argument("--out", default=str(PARALLEL_WEIGHTS))
     parser.add_argument("--k", type=int, default=5)
     parser.add_argument("--bottleneck", type=int, default=1024)
     parser.add_argument("--epochs", type=int, default=8)
@@ -110,20 +103,15 @@ def main():
     parser.add_argument("--lr", type=float, default=1e-3)
     args = parser.parse_args()
 
-    with open(args.data, "r") as f:
-        records = [json.loads(line) for line in f if line.strip()]
-
-    # Last 10% held out (balanced across code/math/general because data is interleaved)
-    n_val_seq = max(15, len(records) // 10)
-    train_recs = records[:-n_val_seq]
-    val_recs = records[-n_val_seq:]
+    records = load_records(args.data)
+    train_recs, val_recs = split_records(records)
     print(f"Loaded {len(records)} sequences -> {len(train_recs)} train / {len(val_recs)} val")
 
     print("Loading frozen Qwen3-4B-4bit...")
-    target, tokenizer = load("mlx-community/Qwen3-4B-4bit")
+    target, _ = load(TARGET_MODEL)
     hidden_size = target.args.hidden_size
 
-    print("\nStep 1/3: Caching frozen hidden states once in RAM...")
+    print("\nStep 1/2: Caching frozen hidden states once in RAM...")
     H_tr, C_tr, Y_tr = extract_features(target, train_recs, args.k)
     H_va, C_va, Y_va = extract_features(target, val_recs, args.k)
     act_dtype = H_tr.dtype
@@ -138,7 +126,7 @@ def main():
         dropout=0.05,
     )
     n_params = sum(v.size for _, v in nn.utils.tree_flatten(head.parameters()))
-    print(f"\nStep 2/3: Training TokenConditionedDraftHead ({n_params/1e6:.2f}M params, K={args.k})")
+    print(f"\nStep 2/2: Training TokenConditionedDraftHead ({n_params/1e6:.2f}M params, K={args.k})")
 
     # Prioritize earlier heads (0.8^j) since Head 2 only helps when Head 1 is accepted
     head_weights = [0.8 ** j for j in range(args.k)]
@@ -192,7 +180,7 @@ def main():
         if val_tau > best_val_tau:
             best_val_tau = val_tau
             head.save_weights(args.out)
-            with open(args.out.replace(".safetensors", "_config.json"), "w") as cf:
+            with open(config_path(args.out), "w") as cf:
                 json.dump({
                     "hidden_size": hidden_size,
                     "num_heads": args.k,
@@ -208,30 +196,7 @@ def main():
         )
         clear_mlx_cache()
 
-    # Reload best weights and run a real end-to-end 256-token speed benchmark
-    print("\nStep 3/3: End-to-End 256-Token Speed Benchmark (Unseen Prompt)...")
-    head.load_weights(args.out)
-    messages = [{"role": "user", "content": "Write a Python function to detect cycles in a directed graph."}]
-    prompt_str = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
-    prompt_ids = tokenizer.encode(prompt_str)
-
-    # Warmup
-    generate_baseline_greedy(target, prompt_ids, max_tokens=16)
-    generate_parallel_spec_greedy(target, head, prompt_ids, max_tokens=16)
-
-    base_tokens, base_s = generate_baseline_greedy(target, prompt_ids, max_tokens=256)
-    spec_tokens, stats = generate_parallel_spec_greedy(target, head, prompt_ids, max_tokens=256)
-
-    base_tps = (len(base_tokens) - 1) / base_s
-    speedup = stats["tps"] / base_tps
-    print(f"Exact token-for-token match vs baseline: {base_tokens == spec_tokens}")
-    print(f"Standalone 4B Baseline : {base_tps:6.2f} tok/s (1.00x)")
-    print(f"Sequential 0.6B Ref    :  38.38 tok/s (1.09x)")
-    print(
-        f"Your Parallel Head K={args.k} : {stats['tps']:6.2f} tok/s ({speedup:.2f}x) | "
-        f"Tau: {stats['tau']:.2f} | Alpha: {stats['alpha']*100:.1f}% | "
-        f"Draft: {stats['avg_draft_ms']:.2f} ms | Verify: {stats['avg_verify_ms']:.2f} ms"
-    )
+    print(f"\nSaved best checkpoint to {args.out} (val tau {best_val_tau:.3f})")
 
 
 if __name__ == "__main__":

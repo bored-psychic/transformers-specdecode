@@ -24,3 +24,10 @@ hf_cache/
 .DS_Store
 .vscode/
 .idea/
+
+# Head settings written next to local checkpoints (reference copies live in configs/)
+checkpoints/*_config.json
+
+# Packaging
+*.egg-info/
+build/

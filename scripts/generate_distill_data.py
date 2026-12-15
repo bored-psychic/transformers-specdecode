@@ -6,6 +6,8 @@ from datasets import load_dataset
 from mlx_lm import load, stream_generate
 from mlx_lm.sample_utils import make_sampler
 
+from specdecode.utils import DATA_PATH, TARGET_MODEL, format_prompt
+
 
 def collect_prompts(n_per_domain: int) -> list[dict]:
     prompts = []
@@ -45,7 +47,7 @@ def collect_prompts(n_per_domain: int) -> list[dict]:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--out", default="/Users/kiyo/transformers/distill_qwen3_4b.jsonl")
+    parser.add_argument("--out", default=str(DATA_PATH))
     parser.add_argument("--per-domain", type=int, default=500, help="Samples per domain (x3 total)")
     parser.add_argument("--max-tokens", type=int, default=256)
     args = parser.parse_args()
@@ -64,7 +66,7 @@ def main():
         return
 
     print("Loading Qwen3-4B-4bit...")
-    model, tokenizer = load("mlx-community/Qwen3-4B-4bit")
+    model, tokenizer = load(TARGET_MODEL)
     greedy = make_sampler(temp=0.0)
     diverse = make_sampler(temp=0.6, top_p=0.95)
 
@@ -72,10 +74,7 @@ def main():
     with open(args.out, "a") as f:
         for idx in range(done, total):
             item = items[idx]
-            messages = [{"role": "user", "content": item["prompt"]}]
-            formatted = tokenizer.apply_chat_template(
-                messages, tokenize=False, add_generation_prompt=True
-            )
+            formatted = format_prompt(tokenizer, item["prompt"])
             prompt_ids = tokenizer.encode(formatted)
 
             # Cap unusually long prompts to keep training memory flat

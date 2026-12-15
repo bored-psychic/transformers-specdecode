@@ -1,0 +1,26 @@
+[
+  {
+    "domain": "code",
+    "prompt": "Write a Python function to detect cycles in a directed graph."
+  },
+  {
+    "domain": "code",
+    "prompt": "Implement a binary search tree with insert and search methods in Python."
+  },
+  {
+    "domain": "math",
+    "prompt": "A store sells notebooks for $4 and pens for $1.50. If Maya buys 3 times as many pens as notebooks and spends $42.50, how many of each did she buy?"
+  },
+  {
+    "domain": "math",
+    "prompt": "Find all integer solutions to x^2 - y^2 = 45. Show your steps."
+  },
+  {
+    "domain": "general",
+    "prompt": "Explain the difference between TCP and UDP with two real-world examples each."
+  },
+  {
+    "domain": "general",
+    "prompt": "Summarize how photosynthesis converts sunlight into chemical energy in 4 clear steps."
+  }
+]
