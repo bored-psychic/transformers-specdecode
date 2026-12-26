@@ -1,0 +1,11 @@
+  teacher 0/405  active 2.37 GB
+  teacher 100/405  active 2.37 GB
+  teacher 200/405  active 2.37 GB
+  teacher 300/405  active 2.37 GB
+  teacher 400/405  active 2.37 GB
+  teacher 0/45  active 2.37 GB
+teacher cached: 405 train, 45 val sequences (726s), peak 3.0 GB, active 0.0 GB
+
+28L before healing: {'top1': 0.7408564814814815, 'tau4': 3.059840425531915, 'tau7': 3.6996996996997}
+28L epoch 1: loss 1.387  top1 66.5%  tau4 2.67  tau7 3.10  (264s, peak 8.5 GB)
+28L epoch 2: loss 1.088  top1 69.4%  tau4 2.82  tau7 3.30  (264s, peak 8.5 GB)

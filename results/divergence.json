@@ -1,0 +1,804 @@
+[
+ {
+  "prompt": 0,
+  "token": 56,
+  "gap": 0.0,
+  "logit": 33.0,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 0,
+  "token": 198,
+  "gap": 0.0,
+  "logit": 36.5,
+  "methods": [
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 1,
+  "token": 53,
+  "gap": 0.25,
+  "logit": 43.5,
+  "methods": [
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 1,
+  "token": 93,
+  "gap": 0.25,
+  "logit": 43.25,
+  "methods": [
+   "28L healed, full system",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 2,
+  "token": 213,
+  "gap": 0.25,
+  "logit": 32.75,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 3,
+  "token": 36,
+  "gap": 0.25,
+  "logit": 40.25,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 3,
+  "token": 109,
+  "gap": 0.25,
+  "logit": 35.0,
+  "methods": [
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 3,
+  "token": 158,
+  "gap": 0.0,
+  "logit": 32.75,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 3,
+  "token": 235,
+  "gap": 0.0,
+  "logit": 35.0,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 4,
+  "token": 115,
+  "gap": 0.25,
+  "logit": 32.5,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 4,
+  "token": 118,
+  "gap": 0.0,
+  "logit": 33.75,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 4,
+  "token": 232,
+  "gap": 0.0,
+  "logit": 32.75,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 5,
+  "token": 27,
+  "gap": 0.0,
+  "logit": 39.25,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 5,
+  "token": 49,
+  "gap": 0.0,
+  "logit": 31.25,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 6,
+  "token": 78,
+  "gap": 0.5,
+  "logit": 33.75,
+  "methods": [
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 6,
+  "token": 251,
+  "gap": 0.0,
+  "logit": 40.75,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 7,
+  "token": 35,
+  "gap": 0.25,
+  "logit": 39.5,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 8,
+  "token": 96,
+  "gap": 0.0,
+  "logit": 33.0,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 8,
+  "token": 186,
+  "gap": 0.0,
+  "logit": 34.5,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 9,
+  "token": 93,
+  "gap": 0.0,
+  "logit": 35.25,
+  "methods": [
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 9,
+  "token": 97,
+  "gap": 0.25,
+  "logit": 34.25,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 9,
+  "token": 178,
+  "gap": 0.125,
+  "logit": 30.25,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 11,
+  "token": 120,
+  "gap": 0.0,
+  "logit": 33.25,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "28L healed + gate",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 12,
+  "token": 58,
+  "gap": 0.25,
+  "logit": 38.5,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 12,
+  "token": 64,
+  "gap": 0.0,
+  "logit": 38.0,
+  "methods": [
+   "28L healed + gate",
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 12,
+  "token": 65,
+  "gap": 0.25,
+  "logit": 37.0,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 13,
+  "token": 87,
+  "gap": 0.0,
+  "logit": 39.0,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 14,
+  "token": 61,
+  "gap": 0.25,
+  "logit": 31.625,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 14,
+  "token": 72,
+  "gap": 0.0,
+  "logit": 40.0,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 14,
+  "token": 172,
+  "gap": 0.0,
+  "logit": 35.5,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 16,
+  "token": 4,
+  "gap": 0.25,
+  "logit": 33.5,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 16,
+  "token": 148,
+  "gap": 0.0,
+  "logit": 33.5,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 16,
+  "token": 243,
+  "gap": 0.0,
+  "logit": 33.25,
+  "methods": [
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 17,
+  "token": 69,
+  "gap": 0.0,
+  "logit": 37.5,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 18,
+  "token": 106,
+  "gap": 0.25,
+  "logit": 38.25,
+  "methods": [
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 18,
+  "token": 139,
+  "gap": 0.25,
+  "logit": 34.0,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 19,
+  "token": 164,
+  "gap": 0.25,
+  "logit": 32.25,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 19,
+  "token": 177,
+  "gap": 0.125,
+  "logit": 26.375,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 20,
+  "token": 72,
+  "gap": 0.0,
+  "logit": 32.25,
+  "methods": [
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 20,
+  "token": 175,
+  "gap": 0.0,
+  "logit": 30.0,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 20,
+  "token": 207,
+  "gap": 0.0,
+  "logit": 26.5,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 21,
+  "token": 36,
+  "gap": 0.25,
+  "logit": 34.25,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 21,
+  "token": 41,
+  "gap": 0.5,
+  "logit": 33.75,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 21,
+  "token": 63,
+  "gap": 0.0,
+  "logit": 34.75,
+  "methods": [
+   "28L healed + gate",
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 21,
+  "token": 75,
+  "gap": 0.0,
+  "logit": 29.875,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 22,
+  "token": 128,
+  "gap": 0.125,
+  "logit": 31.0,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 22,
+  "token": 159,
+  "gap": 0.0,
+  "logit": 25.375,
+  "methods": [
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 22,
+  "token": 228,
+  "gap": 0.125,
+  "logit": 24.875,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 23,
+  "token": 63,
+  "gap": 0.0,
+  "logit": 29.625,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 23,
+  "token": 79,
+  "gap": 0.25,
+  "logit": 28.5,
+  "methods": [
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 23,
+  "token": 82,
+  "gap": 0.0,
+  "logit": 31.0,
+  "methods": [
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 24,
+  "token": 139,
+  "gap": 0.25,
+  "logit": 34.75,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 24,
+  "token": 168,
+  "gap": 0.0,
+  "logit": 37.5,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 24,
+  "token": 208,
+  "gap": 0.0,
+  "logit": 34.75,
+  "methods": [
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 25,
+  "token": 80,
+  "gap": 0.125,
+  "logit": 28.25,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 25,
+  "token": 102,
+  "gap": 0.125,
+  "logit": 26.125,
+  "methods": [
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 25,
+  "token": 246,
+  "gap": 0.0,
+  "logit": 24.375,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 26,
+  "token": 162,
+  "gap": 0.125,
+  "logit": 23.625,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 26,
+  "token": 205,
+  "gap": 0.25,
+  "logit": 26.5,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 26,
+  "token": 206,
+  "gap": 0.125,
+  "logit": 23.75,
+  "methods": [
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 26,
+  "token": 241,
+  "gap": 0.125,
+  "logit": 31.0,
+  "methods": [
+   "28L healed + gate"
+  ]
+ },
+ {
+  "prompt": 27,
+  "token": 112,
+  "gap": 0.125,
+  "logit": 22.75,
+  "methods": [
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 27,
+  "token": 166,
+  "gap": 0.0,
+  "logit": 31.875,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 27,
+  "token": 242,
+  "gap": 0.0,
+  "logit": 22.5,
+  "methods": [
+   "28L healed, full system"
+  ]
+ },
+ {
+  "prompt": 28,
+  "token": 105,
+  "gap": 0.125,
+  "logit": 19.5,
+  "methods": [
+   "28L healed + gate",
+   "parallel head, 8-node tree"
+  ]
+ },
+ {
+  "prompt": 28,
+  "token": 127,
+  "gap": 0.0,
+  "logit": 19.5,
+  "methods": [
+   "baseline (mlx-lm async)"
+  ]
+ },
+ {
+  "prompt": 28,
+  "token": 149,
+  "gap": 0.0,
+  "logit": 28.75,
+  "methods": [
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram"
+  ]
+ },
+ {
+  "prompt": 29,
+  "token": 35,
+  "gap": 0.0,
+  "logit": 28.875,
+  "methods": [
+   "baseline (mlx-lm async)",
+   "0.6B ref, 152K vocab, K=4",
+   "0.6B + 16K vocab, K=4",
+   "28L healed",
+   "28L healed + gate",
+   "28L healed, full system",
+   "parallel head K=5",
+   "parallel head + 16K vocab",
+   "chained GRU K=7",
+   "chained GRU K=7 + n-gram",
+   "parallel head, 8-node tree"
+  ]
+ }
+]

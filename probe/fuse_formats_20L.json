@@ -1,0 +1,44 @@
+[
+ {
+  "format": "LoRA kept separate",
+  "ms": 6.57,
+  "top1": 0.663,
+  "tau4": 2.678,
+  "tau7": 3.117
+ },
+ {
+  "format": "4-bit, group 64",
+  "ms": 4.57,
+  "top1": 0.56,
+  "tau4": 2.206,
+  "tau7": 2.375
+ },
+ {
+  "format": "4-bit, group 32",
+  "ms": 4.78,
+  "top1": 0.628,
+  "tau4": 2.527,
+  "tau7": 2.893
+ },
+ {
+  "format": "5-bit, group 64",
+  "ms": 5.17,
+  "top1": 0.644,
+  "tau4": 2.581,
+  "tau7": 2.961
+ },
+ {
+  "format": "6-bit, group 64",
+  "ms": 5.6,
+  "top1": 0.663,
+  "tau4": 2.679,
+  "tau7": 3.12
+ },
+ {
+  "format": "8-bit, group 64",
+  "ms": 6.53,
+  "top1": 0.664,
+  "tau4": 2.687,
+  "tau7": 3.134
+ }
+]

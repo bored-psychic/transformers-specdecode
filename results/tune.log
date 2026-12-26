@@ -1,0 +1,58 @@
+T=0.0 prompt 1/6 code 10:37
+T=0.0 prompt 2/6 code 10:38
+T=0.0 prompt 3/6 math 10:40
+T=0.0 prompt 4/6 math 10:42
+T=0.0 prompt 5/6 general 10:43
+T=0.0 prompt 6/6 general 10:44
+T=0.0 prompt 1/6 code 10:45
+T=0.0 prompt 2/6 code 10:46
+T=0.0 prompt 3/6 math 10:47
+T=0.0 prompt 4/6 math 10:49
+T=0.0 prompt 5/6 general 10:50
+T=0.0 prompt 6/6 general 10:51
+T=0.0 prompt 1/6 code 10:53
+T=0.0 prompt 2/6 code 10:54
+T=0.0 prompt 3/6 math 10:55
+T=0.0 prompt 4/6 math 10:56
+T=0.0 prompt 5/6 general 10:58
+T=0.0 prompt 6/6 general 10:59
+
+T=0.0
+method                              speedup  +-sd   tau  draft verify  by domain
+28L {"k": 3, "ngram": false}         1.221x  0.13  2.90   23.9   70.8  {'code': 1.22, 'general': 1.09, 'math': 1.35}
+28L {"k": 3, "ngram": true}          1.120x  0.14  2.78   20.2   70.8  {'code': 1.12, 'general': 1.02, 'math': 1.22}
+28L {"k": 4, "ngram": false}         1.184x  0.13  3.29   30.3   72.8  {'code': 1.17, 'general': 1.13, 'math': 1.25}
+28L {"k": 4, "ngram": true}          1.192x  0.15  3.21   27.2   71.4  {'code': 1.16, 'general': 1.05, 'math': 1.36}
+28L {"k": 5, "ngram": false}         1.176x  0.22  3.59   37.0   73.5  {'code': 1.11, 'general': 1.07, 'math': 1.35}
+28L {"k": 5, "ngram": true}          1.189x  0.18  3.55   34.1   73.0  {'code': 1.17, 'general': 1.05, 'math': 1.35}
+28L {"k": 7, "gate": 0.4, "ngram": false}   1.154x  0.19  3.97   48.4   72.4  {'code': 1.12, 'general': 0.99, 'math': 1.34}
+28L {"k": 7, "gate": 0.4, "ngram": true}   1.201x  0.24  3.92   42.7   74.2  {'code': 1.13, 'general': 0.99, 'math': 1.48}
+28L {"k": 7, "gate": 0.6, "ngram": false}   1.279x  0.19  3.86   38.7   70.6  {'code': 1.3, 'general': 1.08, 'math': 1.46}
+28L {"k": 7, "gate": 0.6, "ngram": true}   1.305x  0.15  3.75   31.7   69.9  {'code': 1.29, 'general': 1.15, 'math': 1.48}
+28L {"k": 7, "gate": 0.8, "ngram": false}   1.294x  0.18  3.57   28.6   68.0  {'code': 1.36, 'general': 1.12, 'math': 1.41}
+28L {"k": 7, "gate": 0.8, "ngram": true}   1.350x  0.17  3.45   24.2   67.4  {'code': 1.3, 'general': 1.21, 'math': 1.54}
+24L {"k": 3, "ngram": false}         1.138x  0.16  2.74   19.2   57.6  {'code': 1.19, 'general': 0.97, 'math': 1.25}
+24L {"k": 3, "ngram": true}          1.110x  0.11  2.61   17.0   56.9  {'code': 1.11, 'general': 1.0, 'math': 1.22}
+24L {"k": 4, "ngram": false}         1.161x  0.25  3.06   23.7   57.5  {'code': 1.1, 'general': 0.99, 'math': 1.39}
+24L {"k": 4, "ngram": true}          1.160x  0.21  2.97   20.6   58.0  {'code': 1.1, 'general': 1.0, 'math': 1.38}
+24L {"k": 5, "ngram": false}         1.162x  0.20  3.31   29.9   58.4  {'code': 1.11, 'general': 1.0, 'math': 1.37}
+24L {"k": 5, "ngram": true}          1.160x  0.26  3.22   26.7   58.7  {'code': 1.15, 'general': 0.91, 'math': 1.42}
+24L {"k": 7, "gate": 0.4, "ngram": false}   1.242x  0.34  3.62   32.0   58.1  {'code': 1.21, 'general': 1.02, 'math': 1.5}
+24L {"k": 7, "gate": 0.4, "ngram": true}   1.208x  0.25  3.47   29.5   58.8  {'code': 1.17, 'general': 1.01, 'math': 1.44}
+24L {"k": 7, "gate": 0.6, "ngram": false}   1.275x  0.24  3.25   22.9   56.5  {'code': 1.32, 'general': 1.05, 'math': 1.45}
+24L {"k": 7, "gate": 0.6, "ngram": true}   1.241x  0.21  3.11   20.1   57.2  {'code': 1.2, 'general': 1.06, 'math': 1.46}
+24L {"k": 7, "gate": 0.8, "ngram": false}   1.205x  0.21  2.89   18.0   55.9  {'code': 1.2, 'general': 1.05, 'math': 1.37}
+24L {"k": 7, "gate": 0.8, "ngram": true}   1.261x  0.27  2.96   17.6   55.7  {'code': 1.21, 'general': 1.08, 'math': 1.49}
+20L {"k": 3, "ngram": false}         1.094x  0.12  2.57   16.5   62.6  {'code': 1.15, 'general': 0.95, 'math': 1.19}
+20L {"k": 3, "ngram": true}          1.009x  0.10  2.49   15.3   62.4  {'code': 1.04, 'general': 0.9, 'math': 1.08}
+20L {"k": 4, "ngram": false}         1.108x  0.21  2.83   22.5   63.1  {'code': 1.1, 'general': 0.95, 'math': 1.27}
+20L {"k": 4, "ngram": true}          1.044x  0.22  2.78   18.8   65.6  {'code': 1.0, 'general': 0.85, 'math': 1.28}
+20L {"k": 5, "ngram": false}         1.018x  0.15  3.00   28.7   66.7  {'code': 1.03, 'general': 0.88, 'math': 1.14}
+20L {"k": 5, "ngram": true}          1.062x  0.19  2.94   25.6   65.2  {'code': 1.02, 'general': 0.9, 'math': 1.26}
+20L {"k": 7, "gate": 0.4, "ngram": false}   1.150x  0.25  3.28   25.6   65.2  {'code': 1.21, 'general': 0.9, 'math': 1.34}
+20L {"k": 7, "gate": 0.4, "ngram": true}   1.183x  0.25  3.23   23.1   64.0  {'code': 1.19, 'general': 0.95, 'math': 1.41}
+20L {"k": 7, "gate": 0.6, "ngram": false}   1.211x  0.27  3.00   18.9   61.1  {'code': 1.23, 'general': 0.98, 'math': 1.43}
+20L {"k": 7, "gate": 0.6, "ngram": true}   1.189x  0.23  2.95   16.5   61.7  {'code': 1.16, 'general': 0.99, 'math': 1.42}
+20L {"k": 7, "gate": 0.8, "ngram": false}   1.148x  0.27  2.63   14.9   59.5  {'code': 1.1, 'general': 0.96, 'math': 1.39}
+20L {"k": 7, "gate": 0.8, "ngram": true}   1.124x  0.19  2.51   12.9   59.6  {'code': 1.06, 'general': 0.97, 'math': 1.35}
+best: 28L {"k": 7, "gate": 0.8, "ngram": true}

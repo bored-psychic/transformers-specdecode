@@ -1,0 +1,33 @@
+== lr 1e-4
+teacher cached: 405 train, 45 val sequences (0s), peak 0.0 GB, active 0.0 GB
+
+28L before healing: {'top1': 0.7408564814814815, 'tau4': 3.059840425531915, 'tau7': 3.6996996996997}
+    step 1: loss 1.285
+    step 10: loss 1.085
+    step 25: loss 1.014
+    step 50: loss 0.898
+    step 100: loss 0.916
+28L epoch 1: loss 0.950  top1 76.3%  tau4 3.18  tau7 3.94  (287s, peak 8.5 GB)
+28L best epoch, fused and re-quantized to 4-bit: {'top1': 0.7400462962962963, 'tau4': 3.0530437352245863, 'tau7': 3.6804804804804805}
+== lr 3e-5
+teacher cached: 405 train, 45 val sequences (0s), peak 0.0 GB, active 0.0 GB
+
+28L before healing: {'top1': 0.7408564814814815, 'tau4': 3.059840425531915, 'tau7': 3.6996996996997}
+    step 1: loss 1.285
+    step 10: loss 1.102
+    step 25: loss 1.014
+    step 50: loss 0.883
+    step 100: loss 0.915
+28L epoch 1: loss 0.943  top1 76.3%  tau4 3.18  tau7 3.92  (227s, peak 8.5 GB)
+28L best epoch, fused and re-quantized to 4-bit: {'top1': 0.7402777777777778, 'tau4': 3.0372340425531914, 'tau7': 3.646246246246246}
+== 20L lr 1e-4
+teacher cached: 405 train, 45 val sequences (0s), peak 0.0 GB, active 0.0 GB
+
+20L before healing: {'top1': 0.49710648148148145, 'tau4': 1.9838947990543736, 'tau7': 2.0866366366366367}
+    step 1: loss 2.899
+    step 10: loss 2.455
+    step 25: loss 1.877
+    step 50: loss 1.594
+    step 100: loss 1.583
+20L epoch 1: loss 1.748  top1 66.3%  tau4 2.68  tau7 3.12  (182s, peak 6.5 GB)
+20L best epoch, fused and re-quantized to 4-bit: {'top1': 0.5604166666666667, 'tau4': 2.206117021276596, 'tau7': 2.374924924924925}

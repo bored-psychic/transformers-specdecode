@@ -1,0 +1,122 @@
+[
+  {
+    "domain": "code",
+    "prompt": "Write a Python function to detect cycles in a directed graph."
+  },
+  {
+    "domain": "code",
+    "prompt": "Implement a binary search tree with insert and search methods in Python."
+  },
+  {
+    "domain": "code",
+    "prompt": "Write a Python function that merges two sorted linked lists into one sorted list."
+  },
+  {
+    "domain": "code",
+    "prompt": "Implement an LRU cache in Python with O(1) get and put."
+  },
+  {
+    "domain": "code",
+    "prompt": "Write a SQL query that returns the second highest salary in each department, and explain it."
+  },
+  {
+    "domain": "code",
+    "prompt": "Write a JavaScript debounce function and show how to use it on a search box."
+  },
+  {
+    "domain": "code",
+    "prompt": "Implement Dijkstra's shortest path algorithm in Python using a heap."
+  },
+  {
+    "domain": "code",
+    "prompt": "Write a Python script that counts the ten most common words in a text file."
+  },
+  {
+    "domain": "code",
+    "prompt": "Write a C function that reverses a string in place and explain each step."
+  },
+  {
+    "domain": "code",
+    "prompt": "Write a Python class for a bank account with deposit, withdraw and a transaction history, plus unit tests."
+  },
+  {
+    "domain": "math",
+    "prompt": "A store sells notebooks for $4 and pens for $1.50. If Maya buys 3 times as many pens as notebooks and spends $42.50, how many of each did she buy?"
+  },
+  {
+    "domain": "math",
+    "prompt": "Find all integer solutions to x^2 - y^2 = 45. Show your steps."
+  },
+  {
+    "domain": "math",
+    "prompt": "A train leaves at 9:15 and travels 210 km at 84 km/h. At what time does it arrive?"
+  },
+  {
+    "domain": "math",
+    "prompt": "Find the derivative of f(x) = x^2 * sin(3x) and evaluate it at x = 0."
+  },
+  {
+    "domain": "math",
+    "prompt": "How many ways can 5 people sit in a row if two of them refuse to sit next to each other?"
+  },
+  {
+    "domain": "math",
+    "prompt": "Solve the system 2x + 3y = 12 and 5x - y = 13."
+  },
+  {
+    "domain": "math",
+    "prompt": "A tank fills in 6 hours through one pipe and drains in 10 hours through another. How long does it take to fill with both open?"
+  },
+  {
+    "domain": "math",
+    "prompt": "What is the probability of rolling a sum of 8 with two fair dice, given that the first die is even?"
+  },
+  {
+    "domain": "math",
+    "prompt": "Prove that the sum of the first n odd numbers is n^2."
+  },
+  {
+    "domain": "math",
+    "prompt": "A shirt costs $60 after a 25% discount. What was the original price, and what would it cost with a 40% discount instead?"
+  },
+  {
+    "domain": "general",
+    "prompt": "Explain the difference between TCP and UDP with two real-world examples each."
+  },
+  {
+    "domain": "general",
+    "prompt": "Summarize how photosynthesis converts sunlight into chemical energy in 4 clear steps."
+  },
+  {
+    "domain": "general",
+    "prompt": "Explain how a refrigerator keeps food cold, for a curious twelve-year-old."
+  },
+  {
+    "domain": "general",
+    "prompt": "What are the main differences between a virus and a bacterium?"
+  },
+  {
+    "domain": "general",
+    "prompt": "Write a short email asking a landlord to fix a leaking kitchen tap."
+  },
+  {
+    "domain": "general",
+    "prompt": "Compare renting and buying a home, with three advantages of each."
+  },
+  {
+    "domain": "general",
+    "prompt": "Why does the Moon show phases? Explain briefly."
+  },
+  {
+    "domain": "general",
+    "prompt": "Give me a one-week beginner plan for learning to run 5 km."
+  },
+  {
+    "domain": "general",
+    "prompt": "Describe the causes of the First World War in one paragraph."
+  },
+  {
+    "domain": "general",
+    "prompt": "What should I consider when choosing a laptop for university?"
+  }
+]

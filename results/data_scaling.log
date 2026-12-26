@@ -1,0 +1,10 @@
+20L n= 50: start 1.93  best tau4 2.533 (step 200)  final 2.531  tau7 2.92  top1 62.2%  train loss 0.27  (683s)
+20L n=100: start 1.93  best tau4 2.595 (step 200)  final 2.585  tau7 3.01  top1 63.5%  train loss 0.32  (750s)
+20L n=200: start 1.93  best tau4 2.644 (step 100)  final 2.620  tau7 3.08  top1 65.1%  train loss 0.49  (695s)
+20L n=405: start 1.93  best tau4 2.716 (step 300)  final 2.716  tau7 3.17  top1 66.7%  train loss 1.00  (766s)
+28L n= 50: start 2.99  best tau4 3.087 (step 150)  final 3.076  tau7 3.76  top1 74.6%  train loss 0.26  (1033s)
+28L n=100: start 2.99  best tau4 3.109 (step 150)  final 3.103  tau7 3.80  top1 75.2%  train loss 0.29  (1111s)
+28L n=200: start 2.99  best tau4 3.177 (step 250)  final 3.171  tau7 3.92  top1 76.1%  train loss 0.32  (1014s)
+28L n=405: start 2.99  best tau4 3.179 (step 300)  final 3.179  tau7 3.92  top1 76.3%  train loss 0.52  (1086s)
+done
+exit 0 Fri Dec 18 05:57:26 IST 2026
